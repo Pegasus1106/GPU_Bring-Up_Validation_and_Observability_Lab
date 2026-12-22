@@ -118,7 +118,8 @@ sequenceDiagram
     W->>W: forward pass, CUDA events + synchronize
     W-->>A: logits on device
     A-->>C: predictions, backend from tensor device, model and queue ms
-    Note over A,W: 10 s deadline: unstarted work is skipped (504);<br/>running GPU work finishes and is logged as late
+    Note over A,W: 10 s deadline. Work not yet started is skipped (504)
+    Note over A,W: Work already running on the GPU finishes and is logged as late
 ```
 
 `/readyz` returns `200` only after every stage succeeds in order: configuration validated,
