@@ -162,7 +162,3 @@ Never run two jobs in one checkout at once; chain them with `sbatch --dependency
 `raw-artifacts.tgz` (SHA256 in `evidence/MANIFEST.json`); `evidence/report/evidence_index.json` lists a SHA256 for every raw file so the archive can be verified.
 The evidence contains the cluster username and node names in file paths.
 
-## Limits of these results
-
-Single node, single GPU, one model worker; no multi-node or production-scale claim. Faults are controlled application, exporter and configuration faults
-(plus one injected delay); no firmware, driver or hardware faults. Inputs are synthetic. Performance numbers apply to this service and protocol on shared Sol nodes.
