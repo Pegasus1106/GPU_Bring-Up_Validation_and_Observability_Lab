@@ -20,8 +20,7 @@ spec's numeric limits were treated as targets, not assumed results.
 | AC08 | Bounded overload, no memory growth | PASS | queue peaked at its limit (32), 143,789 explicit 429s, RSS slope -2.7 MB/min |
 | AC09 | A second person reproduces the demo | **NOT RUN** | needs an independent reviewer (`docs/reviewer_checklist.md`) |
 
-Also not done: the five-minute demo recording and Grafana screenshots (Grafana was not run on Sol; each drill saved the
-underlying dashboard data in `panel_data.json` instead).
+
 
 ## What was built
 
